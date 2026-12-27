@@ -1,0 +1,11 @@
+schema = 1
+id = "com.hihusky.Antigravity"
+runtime_id = "antigravity"
+kind = "provider"
+version = "0.0.1"
+target = "linux-x86_64"
+digest = "61000a6ead75991770feb737fb19b41d069803694fea7d85a2df76e825c11677"
+
+[files]
+"provider.toml" = "dbddf3bdd36ac9ebe7c9d11000c202542d767e43f422dc028e284d50dafa3c1f"
+"plugin.wasm" = "2136b3a11f62f3c8b0b307e77bdef763527b8098dcd9df5016542c8b2e79ae17"
