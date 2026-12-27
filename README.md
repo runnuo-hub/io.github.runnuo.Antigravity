@@ -2,7 +2,7 @@
 
 Google Cloud Code Assist / Antigravity OAuth surface with envelope, catalog, and quota WASM hooks
 
-This repository maintains the Nuo Hub distribution recipe for `com.hihusky.Antigravity` on Linux x86-64. Desktop identifies this package as `antigravity`. The publisher maintains the implementation separately.
+This repository maintains the Nuo Hub distribution recipe for `io.github.runnuo.Antigravity` on Linux x86-64. Desktop identifies this package as `antigravity`. The publisher maintains the implementation separately.
 
 - [Package recipe](package.toml) records the runtime ID, version, server digest and content hashes.
 - [Listing](metainfo.toml) supplies the display name, summary and developer namespace.

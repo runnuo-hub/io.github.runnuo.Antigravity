@@ -1,5 +1,5 @@
 schema = 1
-id = "com.hihusky.Antigravity"
+id = "io.github.runnuo.Antigravity"
 name = "Google Antigravity"
 summary = "Google Cloud Code Assist / Antigravity OAuth surface with envelope, catalog, and quota WASM hooks"
-developer = "com.hihusky"
+developer = "io.github.runnuo"
