@@ -1,3 +1,11 @@
-# Integration artwork
+# Google Antigravity icon
 
-The rocket illustration in [icon.svg](icon.svg) identifies this independent integration. Google and Google Antigravity are trademarks of Google LLC. See the [Google product icon guidelines](https://partnermarketinghub.withgoogle.com/brands/google/branding-guidelines/how-to-show-googles-brand/) before proposing any vendor artwork.
+[Original PNG](https://antigravity.google/assets/brand/press/antigravity-symbol-full-color.png) from [Google Antigravity press assets](https://antigravity.google/press/).
+
+Original SHA-256 `cecb98e88d6e320db8fc12bcf59ee297ad18e64b28c483e4a66d4a069c2325ea`
+
+Downsampled the 1024 × 1024 full-color symbol, preserving Google’s transparent margins. Exported as a 128 × 128 RGBA PNG without metadata.
+
+The mark identifies the provider. This recipe grants no rights to the artwork and implies no endorsement.
+
+Google and Google Antigravity are trademarks of Google LLC. See [Google's product integration guidance](https://partnermarketinghub.withgoogle.com/brands/google/use-cases/product-co-branding/).
